@@ -1,0 +1,33 @@
+# JSON Tree Visualizer
+
+**Enhanced** version — React + React Flow + Tailwind.  
+Visualize JSON as a hierarchical, interactive tree with search, highlight, pan/zoom, dark mode, copy path, and export image.
+
+## Run locally
+
+1. Install
+```bash
+npm install
+```
+
+2. Dev
+```bash
+npm run dev
+```
+
+3. Build
+```bash
+npm run build
+```
+
+## Features
+- JSON input + validation
+- React Flow hierarchical visualization
+- Search by JSON path (e.g. `$.user.address.city`)
+- Highlight & center matched node
+- Dark / Light mode
+- Clear / Reset
+- Copy JSON path on node click
+- Export canvas as PNG (screenshot)
+- Zoom / Pan controls and node hover tooltip
+
